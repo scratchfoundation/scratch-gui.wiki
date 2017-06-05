@@ -22,18 +22,21 @@ There are also others, like scratch-storage and scratch-audio.
 - Git (e.g. brew install git)
 
 ### Getting the GUI
-5. Clone GUI
-6. Npm install
-7. Npm start
-8. Open http://0.0.0.0:8601
+1. Clone [GUI](https://github.com/LLK/scratch-gui) and `cd` into it
+2. `npm install` - gets dependencies
+3. `npm start` - starts local server which is hot reloaded
+4. Open http://0.0.0.0:8601
 
 ### Getting the VM
-1. Clone VM
-2. `npm install`
-3. `npm link scratch-vm`
-4. `npm run watch`
+1. Clone [VM](https://github.com/LLK/scratch-vm) and `cd` into it
+2. `npm install` - gets dependencies
+3. `npm run watch` - starts local server and also tells gui to reload if it changes
 
-Now changes to either VM or GUI are hot reloaded. Same process as VM for render, audio, etc. 
+### Linking these 2 repos
+1. `cd` the VM and run `npm link scratch-vm`
+2. `cd` the GUI and run `npm link`
+
+Same process as VM for render, audio, etc. 
 
 Slightly different for scratch-blocks (not hot reloaded, need to run `npm run prepublish` for changes to be visible on the GUI)
  
