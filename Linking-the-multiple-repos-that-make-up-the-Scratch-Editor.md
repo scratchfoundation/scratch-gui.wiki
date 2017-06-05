@@ -53,13 +53,13 @@ Slightly different for scratch-blocks (not hot reloaded, need to run `npm run pr
 
 `cd scratch-vm`
 
-`npm link scratch-vm`
+`npm link`
 
 `npm run watch`
 
 `cd ../scratch-gui`
 
-`npm link`
+`npm link scratch-vm`
 
 `npm install`
 
