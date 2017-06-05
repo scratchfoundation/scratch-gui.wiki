@@ -40,4 +40,29 @@ There are also others, like scratch-storage and scratch-audio.
 Same process as VM for render, audio, etc. 
 
 Slightly different for scratch-blocks (not hot reloaded, need to run `npm run prepublish` for changes to be visible on the GUI)
- 
+
+## Example:
+`mkdir Scratch`
+
+`cd Scratch`
+
+`git clone https://github.com/llk/scratch-gui # if making changes fork the project and check out your copy`
+
+`git clone https://github.com/llk/scratch-vm`
+
+`cd scratch-vm`
+
+`npm link scratch-vm`
+
+`npm run watch`
+
+`cd ../scratch-gui`
+
+`npm link`
+
+`npm install`
+
+`npm start`
+
+http://localhost:8601
+
