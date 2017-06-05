@@ -7,7 +7,7 @@ The staging version of the Scratch GUI, a.k.a. the Scratch Editor, can be viewed
 The Scratch editor is built up modularly from several repos. Each can stand alone, but for development purposes you may need to make dependent changes in multiple repos at once. This guide covers how to link repos.
 
 ### Repos
-You probably won't need all the repos. Clone the repo that the issue you are working on is in, and clone and link other repos as you find necessary.
+You probably won't need all the repos. Clone the repo for the issue you are working on, and clone and link other repos as you need them.
 
 The main ones are: 
 * [GUI](https://github.com/LLK/scratch-gui) - the React-based front end 
