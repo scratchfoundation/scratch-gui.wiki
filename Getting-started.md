@@ -1,19 +1,39 @@
 [This doc is in-progress!]
 
-Prereqs: 
-- Node
-- Git
+The staging version of the Scratch GUI, a.k.a. the Scratch Editor, can be viewed at https://llk.github.io/scratch-gui/.
 
-1. Clone VM
-2. `npm install`
-3. `npm link scratch-vm`
-4. `npm run watch`
+![Scratch editor diagram](https://lh4.googleusercontent.com/JSQN9gCjqduQQfV8nwlFbrdUGSFvQZAF6ouVghU-etGDtICbYollt4ZZONnElSD2Bqdn4EQC_x9sMD0=w2246-h1391)
+
+The Scratch editor is built up modularly from several repos. Each can be run on its own, but for development purposes you may need to make dependent changes in multiple repos at once. This guide covers how to link repos.
+
+### Repos
+You probably won't need all the repos. Clone the repo that the issue you are working on is in, and clone and link other repos as you find necessary.
+
+The main ones are: 
+* [GUI](https://github.com/LLK/scratch-gui) - the React-based front end 
+* [VM](https://github.com/LLK/scratch-vm) - Manages state and does business logic. It sends the state to the GUI.
+* [Scratch Blocks](https://github.com/LLK/scratch-blocks) - branched from [Blockly](https://developers.google.com/blockly/). This repo handles both the UI and logic for the portions of the editor that blocks appear in. Talks to the GUI, which often pipes things through to the VM.
+* [Renderer](https://github.com/LLK/scratch-render) - WebGL-based handler of what appears in the stage area. The GUI tells this what to do.
+
+There are also others, like scratch-storage and scratch-audio.
+
+### Prereqs: 
+- Node (e.g. brew install node)
+- Git (e.g. brew install git)
+
+### Getting the GUI
 5. Clone GUI
 6. Npm install
 7. Npm start
 8. Open http://0.0.0.0:8601
 
-Now changes to either VM or GUI are hot reloaded. Same process for render, audio, etc. 
+### Getting the VM
+1. Clone VM
+2. `npm install`
+3. `npm link scratch-vm`
+4. `npm run watch`
+
+Now changes to either VM or GUI are hot reloaded. Same process as VM for render, audio, etc. 
 
 Slightly different for scratch-blocks (not hot reloaded, need to run `npm run prepublish` for changes to be visible on the GUI)
  
