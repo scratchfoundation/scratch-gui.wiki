@@ -34,8 +34,8 @@ There are also others, like scratch-storage and scratch-audio.
 4. Playground which doesn't use GUI available at http://localhost:8073/playground/
 
 ### Linking these 2 repos
-1. `cd` the VM and run `npm link scratch-vm`
-2. `cd` the GUI and run `npm link`
+1. `cd` the VM and run `npm link`
+2. `cd` the GUI and run `npm link scratch-vm`
 
 Same process as VM for render, audio, etc. 
 
