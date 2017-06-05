@@ -1,4 +1,4 @@
-[This doc is in-progress!]
+[New doc, welcome to edit and improve as you use]
 
 The staging version of the Scratch GUI, a.k.a. the Scratch Editor, can be viewed at https://llk.github.io/scratch-gui/.
 
