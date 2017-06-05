@@ -25,12 +25,13 @@ There are also others, like scratch-storage and scratch-audio.
 1. Clone [GUI](https://github.com/LLK/scratch-gui) and `cd` into it
 2. `npm install` - gets dependencies
 3. `npm start` - starts local server which is hot reloaded
-4. Open http://0.0.0.0:8601
+4. Open http://localhost:8601
 
 ### Getting the VM
 1. Clone [VM](https://github.com/LLK/scratch-vm) and `cd` into it
 2. `npm install` - gets dependencies
-3. `npm run watch` - starts local server and also tells gui to reload if it changes
+3. `npm run watch` - starts local server, and also will tell gui to reload if it changes
+4. Playground which doesn't use GUI available at http://localhost:8073/playground/
 
 ### Linking these 2 repos
 1. `cd` the VM and run `npm link scratch-vm`
