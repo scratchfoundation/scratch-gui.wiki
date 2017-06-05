@@ -4,7 +4,7 @@ The staging version of the Scratch GUI, a.k.a. the Scratch Editor, can be viewed
 
 ![Scratch editor diagram](https://lh4.googleusercontent.com/JSQN9gCjqduQQfV8nwlFbrdUGSFvQZAF6ouVghU-etGDtICbYollt4ZZONnElSD2Bqdn4EQC_x9sMD0=w2246-h1391)
 
-The Scratch editor is built up modularly from several repos. Each can be run on its own, but for development purposes you may need to make dependent changes in multiple repos at once. This guide covers how to link repos.
+The Scratch editor is built up modularly from several repos. Each can stand alone, but for development purposes you may need to make dependent changes in multiple repos at once. This guide covers how to link repos.
 
 ### Repos
 You probably won't need all the repos. Clone the repo that the issue you are working on is in, and clone and link other repos as you find necessary.
