@@ -18,8 +18,8 @@ The main ones are:
 There are also others, like scratch-storage and scratch-audio.
 
 ### Prereqs: 
-- Node (e.g. brew install node)
-- Git (e.g. brew install git)
+- Node 6 (e.g. `brew install node`)
+- Git (e.g. `brew install git`)
 
 ### Getting the GUI
 1. Clone [GUI](https://github.com/LLK/scratch-gui) and `cd` into it
