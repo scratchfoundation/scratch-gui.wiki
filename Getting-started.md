@@ -1,6 +1,6 @@
 [New doc, welcome to edit and improve as you use]
 
-The staging version of the Scratch GUI, a.k.a. the Scratch Editor, can be viewed at https://llk.github.io/scratch-gui/.
+The staging version of the Scratch GUI, a.k.a. the to-be-released Scratch 3.0 Editor, can be viewed at https://llk.github.io/scratch-gui/.
 
 ![Scratch editor diagram](https://lh4.googleusercontent.com/JSQN9gCjqduQQfV8nwlFbrdUGSFvQZAF6ouVghU-etGDtICbYollt4ZZONnElSD2Bqdn4EQC_x9sMD0=w2246-h1391)
 
