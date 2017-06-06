@@ -48,7 +48,7 @@ There are also others, like scratch-storage and scratch-audio.
 1. `cd` the dependency repo and run `npm link`
 2. `cd` the GUI and run `npm link <dependency>`
 
-## Example:
+## Example (Scratch GUI, VM and Blocks linked):
 `mkdir Scratch`
 
 `cd Scratch`
