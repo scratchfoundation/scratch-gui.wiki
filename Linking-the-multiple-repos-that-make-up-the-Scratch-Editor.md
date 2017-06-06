@@ -34,19 +34,19 @@ There are also others, like scratch-storage and scratch-audio.
 3. `npm run watch` - starts local server, and also will tell gui to reload if it changes
 4. Playground which doesn't use GUI available at http://localhost:8073/playground/
 
-### Linking these 2 repos
-1. `cd` the VM and run `npm link`
-2. `cd` the GUI and run `npm link scratch-vm`
-
 ### Same process as VM for render, audio, etc. 
 
 
 ### Slightly different for scratch-blocks
-1. Clone [VM](https://github.com/LLK/scratch-blocks) and `cd` into it
+1. Clone [Scratch blocks](https://github.com/LLK/scratch-blocks) and `cd` into it
 2. `npm install` - gets dependencies
-3. `npm link scratch-vm`
+3. `npm link`
 4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI. (No hot reloading)
 5. INSTEAD OF having to run a server for testing, simply open file:///<your scratch-blocks repo>/tests/vertical_playground.html in a browser
+
+### Linking repos
+1. `cd` the dependency repo and run `npm link`
+2. `cd` the GUI and run `npm link <dependency>`
 
 ## Example:
 `mkdir Scratch`
