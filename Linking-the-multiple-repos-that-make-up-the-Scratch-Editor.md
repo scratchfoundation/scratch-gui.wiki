@@ -41,7 +41,7 @@ There are also others, like scratch-storage and scratch-audio.
 1. Clone [Scratch blocks](https://github.com/LLK/scratch-blocks) and `cd` into it
 2. `npm install` - gets dependencies
 3. `npm link`
-4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI. (No hot reloading)
+4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI, then hard refresh. (No hot reloading)
 5. INSTEAD OF having to run a server for testing, simply open file:///<your scratch-blocks repo>/tests/vertical_playground.html in a browser
 
 ### Linking repos
