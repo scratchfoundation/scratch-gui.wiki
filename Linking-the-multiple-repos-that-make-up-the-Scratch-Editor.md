@@ -38,9 +38,15 @@ There are also others, like scratch-storage and scratch-audio.
 1. `cd` the VM and run `npm link`
 2. `cd` the GUI and run `npm link scratch-vm`
 
-Same process as VM for render, audio, etc. 
+### Same process as VM for render, audio, etc. 
 
-Slightly different for scratch-blocks (not hot reloaded, need to run `npm run prepublish` for changes to be visible on the GUI)
+
+### Slightly different for scratch-blocks
+1. Clone [VM](https://github.com/LLK/scratch-blocks) and `cd` into it
+2. `npm install` - gets dependencies
+3. `npm link scratch-vm`
+4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI. (No hot reloading)
+5. INSTEAD OF having to run a server for testing, simply open file:///<your scratch-blocks repo>/tests/vertical_playground.html in a browser
 
 ## Example:
 `mkdir Scratch`
@@ -49,17 +55,29 @@ Slightly different for scratch-blocks (not hot reloaded, need to run `npm run pr
 
 `git clone https://github.com/llk/scratch-gui # if making changes fork the project and check out your copy`
 
-`git clone https://github.com/llk/scratch-vm`
+`git clone https://github.com/llk/scratch-vm # if making changes fork the project and check out your copy`
+
+`git clone https://github.com/llk/scratch-blocks # if making changes fork the project and check out your copy`
 
 `cd scratch-vm`
+
+`npm install`
 
 `npm link`
 
 `npm run watch`
 
+`cd ../scratch-blocks`
+
+`npm install`
+
+`npm link`
+
 `cd ../scratch-gui`
 
-`npm link scratch-vm`
+`npm install`
+
+`npm link scratch-vm scratch-blocks`
 
 `npm install`
 
