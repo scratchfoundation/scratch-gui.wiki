@@ -8,4 +8,4 @@ Testing projects
 * To view a project in 2.0: https://scratch.mit.edu/projects/164075704/#editor
 * Use the same project ID in the URL in 3.0: https://llk.github.io/scratch-gui/#164075704
 
-Questions? Contact rschamp@media.mit.edu
+Questions? [File an issue!](https://github.com/LLK/scratch-gui/issues/new)
