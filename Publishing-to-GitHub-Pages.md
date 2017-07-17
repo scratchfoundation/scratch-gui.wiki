@@ -6,7 +6,7 @@ up to track the fork you intend to publish to.
 
 ```bash
 # Build for github.io
-BASE_PATH=/scratch-gui/ npm run build
+npm run build
 # Commit and push the build result to your gh-pages branch
 npm run deploy
 ```
