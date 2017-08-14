@@ -24,22 +24,30 @@ There are also others, like scratch-storage and scratch-audio.
 - GitHub account with SSH key set up
 
 ### Getting the GUI
-1. Clone [GUI](https://github.com/LLK/scratch-gui) and `cd` into it
-2. `npm install` - gets dependencies
-3. `npm start` - starts local server which is hot reloaded
-4. Open http://localhost:8601
+1. Make a fork of [GUI](https://github.com/LLK/scratch-gui)
+2. git clone your fork and `cd` into it
+3. git remote add upstream https://github.com/LLK/scratch-gui.git
+4. git config branch.develop.remote upstream (develop will be where you pull in changes from the official repo)
+5. `npm install` - gets dependencies
+6. `npm start` - starts local server which is hot reloaded
+7. Open http://localhost:8601
 
 ### Getting the VM
-1. Clone [VM](https://github.com/LLK/scratch-vm) and `cd` into it
+1. Make a fork of [VM](https://github.com/LLK/scratch-vm)
+2. git clone your fork and `cd` into it
+3. git remote add upstream https://github.com/LLK/scratch-vm.git
+4. git config branch.develop.remote upstream (develop will be where you pull in changes from the official repo)
 2. `npm install` - gets dependencies
 3. `npm run watch` - starts local server, and also will tell gui to reload if it changes
 4. Playground which doesn't use GUI available at http://localhost:8073/playground/
 
 ### Same process as VM for render, audio, etc. 
 
-
 ### Slightly different for scratch-blocks
-1. Clone [Scratch blocks](https://github.com/LLK/scratch-blocks) and `cd` into it
+1. Make a fork of [Scratch blocks](https://github.com/LLK/scratch-blocks)
+2. git clone your fork and `cd` into it
+3. git remote add upstream https://github.com/LLK/scratch-blocks.git
+4. git config branch.develop.remote upstream (develop will be where you pull in changes from the official repo)
 2. `npm install` - gets dependencies
 3. `npm link`
 4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI, then hard refresh. (No hot reloading)
