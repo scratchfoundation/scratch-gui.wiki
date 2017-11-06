@@ -48,7 +48,7 @@ There are also others, like scratch-storage and scratch-audio.
 2. git clone your fork and `cd` into it
 3. git remote add upstream https://github.com/LLK/scratch-blocks.git
 4. git config branch.develop.remote upstream (develop will be where you pull in changes from the official repo)
-2. `npm install` - gets dependencies
+2. `npm install` - gets dependencies -- If you run into the error 'Closure not found', follow the instructions on the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki) to install the closure library.
 3. `npm link`
 4. INSTEAD OF `npm run watch`, you need to run `npm run prepublish` each time you make a change to scratch blocks that should be reflected in the GUI, then hard refresh. (No hot reloading)
 5. INSTEAD OF having to run a server for testing, simply open file:///<your scratch-blocks repo>/tests/vertical_playground.html in a browser
