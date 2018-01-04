@@ -1,0 +1,50 @@
+## December 2017
+### Features
+- “New Message” option implemented in broadcast dropdown
+- Broadcast message now takes inputs 
+- Unused broadcast messages are deleted when changing sprites
+- “More” category now called “My Blocks”
+- “Data” category now called “Variables”
+- Block language changes: secs => seconds, use “Make” instead of “Create”
+- “Make a Block” modal implemented including arguments and “run without screen refresh”
+- Update looks blocks ordering
+- “Next Backdrop” block now visible to sprites
+- Layer blocks changed to have menus, “go to front/back” and “go forward/backward N layers”
+- New “drag mode” block
+- “Size” property now directly editable in sprite info area (removed rotation style)
+- Welcome preview intro
+- Browser unsupported warning modal (needs follow-up)
+- Feedback google form
+- New sound editor design
+- Coming soon tooltips on un-implemented features (language switcher, variable options, text tool, bitmap editor, etc.)
+- Default project now comes with “count” variable automatically
+- Extension blocks now render with their icons in front
+- Extension categories now show an icon
+- “Flip Horizontal/Vertical” action in paint editor
+- “Curved/Straight” point editing action in paint editor
+- Paint bucket in paint editor
+- Eye dropper in color pickers for the paint editor
+- New styles for selection box in paint editor
+- Different colors used for variables and list blocks
+
+#### Bugs
+- Fix project-destroying errors after duplicating blocks
+- Fix double-rendering bug in renderer
+- Fix touching-color not working for hidden sprites
+- Prevent hidden sprites from stealing clicks
+- Fix sprite dragging for touch devices
+- Show new costumes/sounds in the editor automatically
+- Remove broken “collapse” option from context menu on blocks
+- Prevent attempting to delete the last costume
+- Fix modal titles for list, message and variable creation
+- Limit undo stack size on sound editor
+- Fix default input values on graphics effects blocks
+- Do not leave a pen trail when dragging sprite with pen down
+- Fix legacy pen blocks “set pen color to”
+- Fix importing of certain costumes in paint editor
+- Fix convex hull calculation preventing certain costumes from rendering
+- Fix mobile color bug in renderer
+- Stop all sounds for all targets when “stops all sounds”
+- Reset sound effects on stop
+- Prevent layering blocks from sending sprites behind the stage
+- Clear “answer” on green flag
