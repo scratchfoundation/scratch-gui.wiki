@@ -1,3 +1,25 @@
+## January 2018
+### Features
+- New sprites, backdrops, sounds, and costumes added to libraries
+- Add "escape" button support for exiting fullscreen mode
+- Reorder the motion category
+- Add new layer control blocks to the "looks" category
+- Add user alerts for lack of Internet Explorer support
+- Add user alert for lack of WebGL support
+- Improved rendering quality of vector sprites when scaled up 
+
+### Bugs
+- Fix audio issues with Mozilla Firefox that could result in a fatal exception being thrown (crash)
+- Fix various issues with Microsoft Edge that would result in fatal exceptions being thrown (crash)
+- Fix responsive rendering issues with Mozilla Firefox
+- Fix various rendering issues with Microsoft Edge
+- Fix various issues with monitor positioning and visibility
+- Fix issue caused by dragging a duplicated sprite
+- Fix issue with pen trails while dragging a sprite
+- Fix memory utilization issue with audio buffers
+- Fix issue with initial "undo" state in the paint editor when importing an "empty" costume
+- Fix issues with missing cursor preview in paint editor
+
 ## December 2017
 ### Features
 - “New Message” option implemented in broadcast dropdown
