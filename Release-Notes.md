@@ -16,7 +16,7 @@
 - Fix various issues with monitor positioning and visibility
 - Fix issue caused by dragging a duplicated sprite
 - Fix issue with pen trails while dragging a sprite
-- Fix memory utilization issue with audio buffers
+- Fix memory utilization issue ("leak") with audio buffers
 - Fix issue with initial "undo" state in the paint editor when importing an "empty" costume
 - Fix issues with missing cursor preview in paint editor
 
