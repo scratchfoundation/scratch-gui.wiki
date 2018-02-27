@@ -1,9 +1,9 @@
 ## February 2018
 ### Features
-- Duplicate options for sounds/costumes in context menu (h/t @fsih)
-- New asset menu system including: (h/t @carljbowman)
-- "Surprise" sprite, backdrop, costume and sound buttons 
-- "Blank" sprite and backdrop buttons
+- Duplicate options for sounds/costumes in context menu
+- New asset menu system including:
+    - "Surprise" sprite, backdrop, costume and sound buttons 
+    - "Blank" sprite and backdrop buttons
 - Add small drag threshold for selecting sprite on stage
 
 ### Bugs
