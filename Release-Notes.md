@@ -1,3 +1,17 @@
+## February 2018
+### Features
+- Duplicate options for sounds/costumes in context menu (h/t @fsih)
+- New asset menu system including: (h/t @carljbowman)
+- "Surprise" sprite, backdrop, costume and sound buttons 
+- "Blank" sprite and backdrop buttons
+- Add small drag threshold for selecting sprite on stage
+
+### Bugs
+- Make all button images not draggable
+- Fix a crash when deleting costumes using the context menu
+- Fix issues with projects that name a sprite “Stage”
+- Fix issues with “Stop” block causing crashes
+
 ## January 2018
 ### Features
 - New sprites, backdrops, sounds, and costumes added to libraries
