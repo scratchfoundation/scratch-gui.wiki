@@ -1,6 +1,6 @@
 ## February 2018
 ### Features
-- Duplicate options for sounds/costumes in context menu
+- Duplicate options for sounds/costumes in context (right click) menu
 - New asset menu system including:
     - "Surprise" sprite, backdrop, costume and sound buttons 
     - "Blank" sprite and backdrop buttons
