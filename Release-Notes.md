@@ -14,6 +14,7 @@
 - Fix issues with projects that name a sprite “Stage”
 - Fix issues with “Stop” block causing crashes
 - Fix issues with sprite thumbnails being scaled incorrectly
+- Fix issues where the rendering engine (stage) may stop working due to too many WebGL contexts being created
 
 ## January 2018
 ### Features
