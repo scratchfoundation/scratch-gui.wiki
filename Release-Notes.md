@@ -13,6 +13,7 @@
 - Fix a crash when deleting costumes using the context menu
 - Fix issues with projects that name a sprite “Stage”
 - Fix issues with “Stop” block causing crashes
+- Fix issues with sprite thumbnails being scaled incorrectly
 
 ## January 2018
 ### Features
