@@ -5,6 +5,8 @@
     - "Surprise" sprite, backdrop, costume and sound buttons 
     - "Blank" sprite and backdrop buttons
 - Add small drag threshold for selecting sprite on stage
+- Sharing blocks between sprites (aka "Share the Love")
+- Loading a Scratch 2.0 project via the preview modal
 
 ### Bugs
 - Make all button images not draggable
