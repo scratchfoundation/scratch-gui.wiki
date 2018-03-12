@@ -1,3 +1,9 @@
+## March 2018
+### Bugs
+- Fixes some issues in the sprite, costume, sound, and backdrop libraries
+- Improves performance of the sound and costume tabs
+- Improves performance of the paint brush in the vector paint editor
+
 ## February 2018
 ### Features
 - Duplicate options for sounds/costumes in context (right click) menu
