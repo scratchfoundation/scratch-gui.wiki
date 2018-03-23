@@ -1,8 +1,13 @@
 ## March 2018
+### Features
+- "When stage clicked" block that switches between sprite/stage correctly.
+
 ### Bugs
 - Fixes some issues in the sprite, costume, sound, and backdrop libraries
 - Improves performance of the sound and costume tabs
 - Improves performance of the paint brush in the vector paint editor
+- Fixes issues where new backdrop was not selected in paint editor when added
+- Improves error handling when sb2 projects are loaded
 
 ## February 2018
 ### Features
