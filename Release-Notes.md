@@ -7,6 +7,7 @@
 
 ### Bugs
 - Various fixes to the paint editor
+- Various performance improvements
 
 ## March 2018
 ### Features
