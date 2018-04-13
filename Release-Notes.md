@@ -1,3 +1,13 @@
+## April 2018
+### Features
+- Video motion extension
+- Locally save and load SB3 files from you your computer
+- Updates to the sprite / sound / costume tile design
+- Minor changes to block names and colors
+
+### Bugs
+- Various fixes to the paint editor
+
 ## March 2018
 ### Features
 - "When stage clicked" block that switches between sprite/stage correctly.
