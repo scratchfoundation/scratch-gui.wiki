@@ -4,10 +4,15 @@
 - Locally save and load SB3 files from you your computer
 - Updates to the sprite / sound / costume tile design
 - Minor changes to block names and colors
+- New library design
+- Uploading sounds from file
+- Minor updates to operator block ordering and language
 
 ### Bugs
 - Various fixes to the paint editor
 - Various performance improvements
+- Fix sprite dragging after using "say"
+- Fix "say" block on empty costume sprites
 
 ## March 2018
 ### Features
