@@ -3,9 +3,10 @@
 - Video motion extension
 - Locally save and load SB3 files from you your computer
 - Updates to the sprite / sound / costume tile design
+- New library design and improved search
+- Uploading sounds and costumes from file (svg, jpg, png, mp3, wav)
+- Initial version of the "How-To" library with step-by-step tutorials and videos
 - Minor changes to block names and colors
-- New library design
-- Uploading sounds from file
 - Minor updates to operator block ordering and language
 
 ### Bugs
@@ -13,6 +14,8 @@
 - Various performance improvements
 - Fix sprite dragging after using "say"
 - Fix "say" block on empty costume sprites
+- Fix some issues when switching sprites while using "My Blocks"
+- Allow browser "back" button to escape from libraries
 
 ## March 2018
 ### Features
