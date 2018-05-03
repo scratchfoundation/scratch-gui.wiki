@@ -58,7 +58,7 @@ _Note: You will need to ensure your branch has no lint errors for the build to b
 If you would like to show off a version of the GUI with a custom build of one of the `scratch-*` packages (usually `scratch-vm` or `scratch-blocks`), follow these steps:
 * In `package.json`, move the `devDependency` for the package to the `dependencies` section, and update it to your branch:
     ```json
-    "dependencies": {
+    "devDependencies": {
       ...
       "scratch-blocks": "scratch-blocks@0.1.0-prerelease.201805020000",
       "scratch-vm": "scratch-vm@0.1.0-prerelease.201805020000",
@@ -67,7 +67,7 @@ If you would like to show off a version of the GUI with a custom build of one of
     ```
     becomes
     ```json
-    "devDependencies": {
+    "dependencies": {
       "scratch-blocks": "github:yourusername/scratch-blocks#your-branch",
       "scratch-vm": "github:yourusername/scratch-vm#your-branch"
     }
