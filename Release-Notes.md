@@ -1,3 +1,17 @@
+## May 2018
+### Features
+- Add initial bitmap paint editor (most tools are not implemented yet)
+- Add costume and backdrop via camera
+- Add menu of current backdrops to the "when backdrop switches to" hat block
+- Additional vector sprites/costumes
+
+### Bugfixes
+- Fix say/think bubbles showing the previous message for a flash
+- Fix say/think bubbles going offscreen with large backdrops
+- Fix a bug where adding sprites while switching costumes via code could crash the editor
+- Fix a bug where the "costumes" tab was not showing "backdrops" when you select the stage.
+- Fix project downloading on Microsoft Edge
+
 ## April 2018
 ### Features
 - Video motion extension
