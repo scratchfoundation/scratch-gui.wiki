@@ -3,6 +3,12 @@
 - Add initial bitmap paint editor (most tools are not implemented yet)
 - Add costume and backdrop via camera
 - Add menu of current backdrops to the "when backdrop switches to" hat block
+- Support adding sprites from files (`sprite2` or images)
+- Major performance improvements when switching between sprites
+- Performance improvements to "touching color" blocks
+- Support for large, slider and list monitors
+- Support for importing monitors from Scratch 2.0 projects
+- Implement blocks for showing and hiding variable and list monitors
 - Additional vector sprites/costumes
 
 ### Bugfixes
@@ -11,6 +17,7 @@
 - Fix a bug where adding sprites while switching costumes via code could crash the editor
 - Fix a bug where the "costumes" tab was not showing "backdrops" when you select the stage.
 - Fix project downloading on Microsoft Edge
+- Fix a bug where adding an empty sprite caused the stage to become unresponsive
 
 ## April 2018
 ### Features
