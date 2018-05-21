@@ -18,6 +18,8 @@
 - Fix a bug where the "costumes" tab was not showing "backdrops" when you select the stage.
 - Fix project downloading on Microsoft Edge
 - Fix a bug where adding an empty sprite caused the stage to become unresponsive
+- Fix a series of bugs that made the category menu feel less responsive / accurate
+- Fix a bug where monitors would change position / be inaccurately scaled in fullscreen mode
 
 ## April 2018
 ### Features
