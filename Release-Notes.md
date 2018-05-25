@@ -1,4 +1,24 @@
-## May 2018
+## Late May 2018
+### Features
+- Add font picker tool with several new fonts
+- Add username block to the toolbox
+- Add preview of the backpack in "coming soon" mode
+- Continue adding tags to help organize the libraries
+- Add new letter sprites
+- Update how-to guides
+
+### Bugfixes
+- Fix a bug where sprites could go behind the video and pen layers
+- Fix a bug where new variables would not show up in the toolbox after switching editor tabs
+- Fix several bugs involving list monitors
+- Fix a bug where block inputs could show up above libraries or in fullscreen mode
+- Fix several issues with text editing in the costume editor on Firefox
+- Fix an issue where some backdrops could be positioned wrong
+- Fix a bug where speech bubble could show up incorrectly after the sprite is made visible
+- Fix a bug where the costume editor would group objects incorrectly when switching costumes
+- Fix several bugs with text sizing/positioning on imported projects
+
+## Early May 2018
 ### Features
 - Add initial bitmap paint editor (most tools are not implemented yet)
 - Add costume and backdrop via camera
