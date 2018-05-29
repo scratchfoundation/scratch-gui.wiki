@@ -1,28 +1,11 @@
-## Late May 2018
-### Features
-- Add font picker tool with several new fonts
-- Add username block to the toolbox
-- Add preview of the backpack in "coming soon" mode
-- Continue adding tags to help organize the libraries
-- Add new letter sprites
-- Update how-to guides
-
-### Bugfixes
-- Fix a bug where sprites could go behind the video and pen layers
-- Fix a bug where new variables would not show up in the toolbox after switching editor tabs
-- Fix several bugs involving list monitors
-- Fix a bug where block inputs could show up above libraries or in fullscreen mode
-- Fix several issues with text editing in the costume editor on Firefox
-- Fix an issue where some backdrops could be positioned wrong
-- Fix a bug where speech bubble could show up incorrectly after the sprite is made visible
-- Fix a bug where the costume editor would group objects incorrectly when switching costumes
-- Fix several bugs with text sizing/positioning on imported projects
-
-## Early May 2018
+## May 2018
 ### Features
 - Add initial bitmap paint editor (most tools are not implemented yet)
 - Add costume and backdrop via camera
 - Add menu of current backdrops to the "when backdrop switches to" hat block
+- Add font picker tool with several new fonts
+- Add username block to the toolbox
+- Add preview of the backpack in "coming soon" mode
 - Support adding sprites from files (`sprite2` or images)
 - Major performance improvements when switching between sprites
 - Performance improvements to "touching color" blocks
@@ -30,6 +13,9 @@
 - Support for importing monitors from Scratch 2.0 projects
 - Implement blocks for showing and hiding variable and list monitors
 - Additional vector sprites/costumes
+- Continue adding tags to help organize the libraries
+- Add new letter sprites
+- Update how-to guides
 
 ### Bugfixes
 - Fix say/think bubbles showing the previous message for a flash
@@ -40,6 +26,15 @@
 - Fix a bug where adding an empty sprite caused the stage to become unresponsive
 - Fix a series of bugs that made the category menu feel less responsive / accurate
 - Fix a bug where monitors would change position / be inaccurately scaled in fullscreen mode
+- Fix a bug where sprites could go behind the video and pen layers
+- Fix a bug where new variables would not show up in the toolbox after switching editor tabs
+- Fix several bugs involving list monitors
+- Fix a bug where block inputs could show up above libraries or in fullscreen mode
+- Fix several issues with text editing in the costume editor on Firefox
+- Fix an issue where some backdrops could be positioned wrong
+- Fix a bug where speech bubble could show up incorrectly after the sprite is made visible
+- Fix a bug where the costume editor would group objects incorrectly when switching costumes
+- Fix several bugs with text sizing/positioning on imported projects
 
 ## April 2018
 ### Features
