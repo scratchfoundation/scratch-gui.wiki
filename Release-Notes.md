@@ -1,3 +1,16 @@
+## June 1, 2018
+### Features
+- Initial implementation of comments (can be imported from Scratch 2)
+- Add ability to share blocks to the stage
+- Add "Google Translate" extension
+
+### Fixes
+- Fix several text positioning issues with imported projects
+- Fix fullscreen monitors, they can no longer be double/right clicked
+- Fix several monitor UI issues (h/t @sjhuang26 and @Kenny2github)
+- Fix intermittent issue with block highlighting on Safari
+- Update unsupported browser list to include Vivaldi (h/t @apple502j)
+
 ## May 2018
 ### Features
 - Add initial bitmap paint editor (most tools are not implemented yet)
