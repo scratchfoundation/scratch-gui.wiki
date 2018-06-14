@@ -77,7 +77,6 @@ If you would like to show off a version of the GUI with a custom build of one of
     install:
     - npm install
     - npm update
-    - cd node_modules/scratch-vm && npm --production=false install && npm run build && cd -
     - cd node_modules/scratch-blocks && ln -s $(npm root)/google-closure-library ../closure-library --force && npm --production=false install && cd -
     ```
 * Push your scratch-gui branch to your own fork using the "automated" method above, or just push to the LLK fork if you have permission to do so in order to see it on llk.github.io.
