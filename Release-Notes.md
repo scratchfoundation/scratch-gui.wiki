@@ -13,6 +13,12 @@
 - Fix several overlapping UI element issues (h/t @sjhuang26)
 - Fix an issue where monitors could lose their position/style when hidden (h/t @technoboy10)
 
+## June 8, 2018
+### Features
+- Pen size can now fill whole stage at once
+- Many new tags / categories have been added to the costumes library
+- Several new bitmap backdrops have been added to the backdrops library
+
 ## June 1, 2018
 ### Features
 - Initial implementation of comments (can be imported from Scratch 2)
