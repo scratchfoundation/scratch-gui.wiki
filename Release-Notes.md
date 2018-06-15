@@ -1,3 +1,18 @@
+## June 15, 2018
+### Features
+- Drag and drop sorting of costumes, sounds and sprites
+- Editing and saving block and workspace comments
+- New bitmap editor tools: fill bucket, rectangle tool and eraser tool
+- Small stage toggle switch
+
+### Fixes
+- Fix an issue where the editor would crash in Microsoft Edge 15
+- Fix an issue where the costume editor tab could crash while the project was running
+- Fix an issue where sounds could continue to play after leaving the sound library
+- Improve sound playback quality while using the sound library
+- Fix several overlapping UI element issues (h/t @sjhuang26)
+- Fix an issue where monitors could lose their position/style when hidden (h/t @technoboy10)
+
 ## June 1, 2018
 ### Features
 - Initial implementation of comments (can be imported from Scratch 2)
