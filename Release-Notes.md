@@ -1,3 +1,17 @@
+## June 22, 2018
+### Features
+- Share costumes and sounds to other sprites by dragging it over the sprite tile
+- Creating code comments through the right-click menu
+- Add new bitmap editor text and oval tools
+- Add a new menu item for "Choose a Sprite/Costume/Sound/Backdrop" to make the action menus more clear
+- Add new "baseball" and "spooky"-themed sprites and backdrops
+- Updates to the How-To library
+
+### Fixes
+- Fix an issue with dragging costumes/sounds on touch Chromebooks
+- Fix a bug with the "delete item" button in list monitors
+- Language changes for the "File" menu
+
 ## June 15, 2018
 ### Features
 - Drag and drop sorting of costumes, sounds and sprites
