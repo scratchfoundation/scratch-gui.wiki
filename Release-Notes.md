@@ -1,3 +1,17 @@
+## July 13, 2018
+### Features
+- Variables and lists can now be created as "This sprite only" or "For all sprites"
+- New bitmap costumes and backdrops in the libraries
+- Interface updates for the "How-Tos", now called "Tutorials", including style changes to the menu bar and cards
+- Interface updates to the stage selector, making it more clear (blue) when it is the active target
+- Outline mode for the bitmap oval/rectangle tools
+- Extension block updates: new color (aqua) and new icons
+
+### Bugfixes
+- Extension blocks update when the language is changed (note, however, the category name still does not update)
+- Several interface elements are now translatable that were not before
+- Safari 9 no longer shows blank page
+
 ## June 22, 2018
 ### Features
 - Share costumes and sounds to other sprites by dragging it over the sprite tile
