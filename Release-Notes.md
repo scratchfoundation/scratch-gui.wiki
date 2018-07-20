@@ -1,3 +1,14 @@
+## July 20, 2018
+### Features
+- EV3 and micro:bit hardware extensions
+- Language switching
+- Gradients in the paint editor in vector and bitmap
+- Updates to the tutorials library
+
+### Bug fixes
+- Do not crash when importing project files that aren't useable
+- Fix some issues with the costume library names and file types
+
 ## July 13, 2018
 ### Features
 - Variables and lists can now be created as "This sprite only" or "For all sprites"
