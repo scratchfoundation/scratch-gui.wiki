@@ -1,3 +1,19 @@
+## August 3rd, 2018
+### Features
+- Direction and rotation style widget 
+- Turbo mode menu item 
+- Dragging sprites now brings them to the front (like Scratch 2)
+- Improvements to the way bitmap select works (no longer removes it from the costume when moving a selection)
+- Scratch3 downloaded files maintain layer ordering
+
+### Bug fixes
+- Bitmap select tool no longer deletes the selection when selecting outside the canvas bounds on Safari
+- Fix for unreachable costumes/sounds at the bottom of a long list 
+- Fix for sprite tiles disappearing after changing zoom level/resizing the window 
+- Fix issue where you were able to undo back to other sprites code on the workspace after switching sprites 
+- Fix issue where sharing blocks multiple times could cause a crash
+- Sprites now import from scratch 2 in the correct layer order and sprite-selector order.
+
 ## July 20, 2018
 ### Features
 - EV3 and micro:bit hardware extensions
