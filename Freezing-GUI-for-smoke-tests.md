@@ -1,6 +1,6 @@
 1. Pull down LLK/scratch-gui's develop branch locally
 2. Push it to LLK/scratch-gui's smoke branch
-3. Tell everyone to stop committing anything to any branch on Fridays (although we figured out that if you can find the commit that matches the NPM deploy that was referred to by GUI, then you can make your fix off of that, maybe?)
+3. Tell everyone to stop committing anything to any dependency repo on Fridays (although we figured out that if you can find the commit that matches the NPM deploy that was referred to by GUI, then you can make your fix off of that, maybe?) (Maybe it is easier to just say no commits on Fridays)
 4. Make a pull request from LLK/scratch-gui's smoke to LLK/scratch-gui's master branch
 - Go through all commits since last smoke test, including all commits on all dependency repos such as scratch-vm, and summarize them in the PR
 - Call out outside contributors
