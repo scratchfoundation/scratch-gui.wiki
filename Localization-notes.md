@@ -49,6 +49,10 @@ Sync editor translations (with `-f` to force update)
 ```
 tx pull -r 'scratch-editor.*' -f
 ```
+If there are new languages, pull those resources
+```
+tx pull -r 'scratch-editor.*' -l <locale>
+```
 
 #### scratch-gui
 Once the new versions of both scratch-blocks and scratch-l10n are available update the package.json to use the new versions.
