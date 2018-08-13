@@ -1,12 +1,12 @@
-1. Pull down LLK/scratch-gui's develop branch locally
-2. Push it to LLK/scratch-gui's smoke branch
-3. Tell everyone to stop committing anything to any dependency repo on Fridays (although we figured out that if you can find the commit that matches the NPM deploy that was referred to by GUI, then you can make your fix off of that, maybe?) (Maybe it is easier to just say no commits on Fridays)
-4. Make a pull request from LLK/scratch-gui's smoke to LLK/scratch-gui's master branch
+1. Make sure last week's smoke branch is deleted from https://github.com/LLK/scratch-gui/branches. If it's still around, remove it.
+2. On GitHub, from https://github.com/LLK/scratch-gui, click on the branch `develop` dropdown and type `smoke`, and choose "Create branch: smoke"
+3. Tell everyone to stop merging PRs to scratch-* repos
+4. Make a pull request from LLK/scratch-gui's `smoke` to LLK/scratch-gui's `master` branch
 - Go through all commits since last smoke test, including all commits on all dependency repos such as scratch-vm, and summarize them in the PR
 - Call out outside contributors
-5. Set label needs-qa and assign to Bryce
+5. Set label `needs-qa` and assign to Bryce
 6. Do smoke tests
-7. If anyone needs to fix anything, they should fix on top of smoke branch.
-8. Merge that fix into both develop and master
-9. If no one needs to fix anything, merge PR into master
+7. If anyone needs to fix anything, they should make the PR for their fix into the `smoke` branch.
+8. If any fixes or other changes have been pushed to `smoke`, open a PR from `smoke` to `develop` (in addition to the already open PR from `smoke` to `master`)
+9. After the `smoke` branch is marked `QA-OK`, merge the PR(s).
 10. Delete smoke branch from GUI after smoke tests. Do not delete master.
