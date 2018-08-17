@@ -53,6 +53,7 @@ If there are new languages, pull those resources
 ```
 tx pull -r 'scratch-editor.*' -l <locale>
 ```
+Languages can be added without adding them to the languages menu. This may be useful if a language is incomplete, but it's helpful for reviewers need to see the translations in context. When a language reaches 100% translated, it can be added to the menu. Edit `supported-locales.js`, to add a line to the `locales` const. If it's a language that has been translated on www, the name should be in the `wwwLocales` object. Otherwise find the name of the language as said in the language. We may need to contact the translators for this.
 
 #### scratch-gui
 Once the new versions of both scratch-blocks and scratch-l10n are available update the package.json to use the new versions.
