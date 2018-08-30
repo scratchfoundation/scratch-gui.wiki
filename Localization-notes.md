@@ -28,9 +28,9 @@ You need a developer account on Transifex for this.
 
 ### Pull updated translations from Transifex
 #### scratch-blocks
-Pull updated translations from transifex:
+Pull updated translations from transifex (-a to get everything):
 ```
-> tx pull
+> tx pull -a
 ```
 If there are new languages to add
 ```
