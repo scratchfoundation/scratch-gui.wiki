@@ -1,3 +1,15 @@
+## September 4th, 2018
+### Features
+- Make Scratch logo a link (HT @apple502j)
+- "Right-to-Left" language support  (e.g. Hebrew and Arabic)
+- Auto zoom into costumes in the paint editor
+
+### Bug Fixes
+- Fix issue where switching away from the "code" tab to the "costumes" or "sounds" tab could cause a crash
+- Fix issues with commands being sent too quickly to Bluetooth Low Energy (BLE) extensions
+- Fix issues with saving and loading comments
+- Fix issues with highlighting on executing block stacks
+
 ## August 3rd, 2018
 ### Features
 - Direction and rotation style widget 
