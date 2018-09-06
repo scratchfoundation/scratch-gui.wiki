@@ -88,8 +88,6 @@ There are also others, like scratch-storage and scratch-audio.
 
 `npm link scratch-vm scratch-blocks`
 
-`npm install`
-
 `npm start`
 
 http://localhost:8601
