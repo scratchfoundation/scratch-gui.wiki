@@ -3,6 +3,7 @@
 - Make Scratch logo a link (HT @apple502j)
 - "Right-to-Left" language support  (e.g. Hebrew and Arabic)
 - Auto zoom into costumes in the paint editor
+- Support for the LEGO WeDo 2.0
 
 ### Bug Fixes
 - Fix issue where switching away from the "code" tab to the "costumes" or "sounds" tab could cause a crash
