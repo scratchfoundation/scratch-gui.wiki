@@ -18,7 +18,7 @@ The main ones are:
 There are also others, like scratch-storage and scratch-audio.
 
 ### Prereqs: 
-- Node 8 (e.g. `brew install node`) <-- This recently said 6
+- Node 8 (e.g. `brew install node`) 
     - If you have multiple versions of Node, you can switch between them using nvm on Mac or https://github.com/coreybutler/nvm-windows on windows
 - Git (e.g. `brew install git`)
 - GitHub account with SSH key set up
@@ -38,7 +38,7 @@ There are also others, like scratch-storage and scratch-audio.
 3. git remote add upstream https://github.com/LLK/scratch-vm.git
 4. git config branch.develop.remote upstream (develop will be where you pull in changes from the official repo)
 2. `npm install` - gets dependencies
-3. `npm run watch` - starts local server, and also will tell gui to reload if it changes
+3. ~~`npm run watch` - starts local server, and also will tell gui to reload if it changes~~
 4. Playground which doesn't use GUI available at http://localhost:8073/playground/
 
 ### Same process as VM for render, audio, etc. 
