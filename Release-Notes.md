@@ -1,3 +1,15 @@
+## September 17th, 2018
+### Features
+- Added a "fence" for paint tools to make it harder to loose artwork off the side of the canvas
+- Added keyboard shortcuts (e.g. "cmd + A", "cmd + C", "cmd + V", "cmd + Z") to the paint editor
+- Increased the size of scrollbars in the paint editor
+
+### Bug Fixes
+- Fix various issues for hardware extensions (micro:bit, LEGO WeDo 2.0, LEGO MINDSTORMS EV3)
+- Fix various issues with importing Scratch 2.0 projects
+- Fix various issues with transparent fills in the bitmap paint editor
+- Fix issue where bitmap shapes could disappear when switching modes
+
 ## September 4th, 2018
 ### Features
 - Make Scratch logo a link (HT @apple502j)
