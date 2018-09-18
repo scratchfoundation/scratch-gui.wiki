@@ -35,6 +35,7 @@ It's important to push new strings before you pull translations, as this will al
 ```
 
 ### Pull updated translations from Transifex
+
 #### scratch-blocks
 Pull updated translations from Transifex.
 
@@ -66,6 +67,10 @@ Now that you have the latest json files, generate the new scratch-msgs:
 npm run translate:update
 ```
 Note: if there are problems in the translations the last command will report them. For example, missing placeholders. You will need to fix the problems in Transifex, and then repeat the instructions to update translations.
+
+#### Create a pull request
+
+Finally, create a new git branch, commit the updated `msg/scratch_msgs.js` file, push it to your fork, and create a new pull request.
 
 #### scratch-l10n
 Sync editor translations (with `-f` to force update)
