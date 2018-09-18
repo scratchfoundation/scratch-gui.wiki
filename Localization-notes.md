@@ -1,5 +1,10 @@
 ## Process for manually updating translations
+
 You need a developer account on Transifex for this.
+
+### Install Transifex client
+
+If you haven't already, install the Transifex client and follow instructions for generating an API token and running `tx init`. (Note that you may need to abort `tx init` partway through; the point is to establish your Transifex API token locally.)
 
 ### Push all new strings to Transifex
 #### scratch-blocks
