@@ -73,6 +73,8 @@ Note: if there are problems in the translations the last command will report the
 Finally, create a new git branch, commit the updated `msg/scratch_msgs.js` file, push it to your fork, and create a new pull request.
 
 #### scratch-l10n
+For the time being, we are not pulling everything that scratch-l10n is configured to request -- we just want the editor project's translations. 
+ 
 Sync editor translations (with `-f` to force update)
 ```
 tx pull -r 'scratch-editor.*' -f
