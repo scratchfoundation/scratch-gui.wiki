@@ -7,6 +7,9 @@ You need a developer account on Transifex for this.
 If you haven't already, install the Transifex client and follow instructions for generating an API token and running `tx init`. (Note that you may need to abort `tx init` partway through; the point is to establish your Transifex API token locally.)
 
 ### Push all new strings to Transifex
+
+It's important to push new strings before you pull translations, as this will allow Transifex to include defaults (generally the English defaults you have provided) for new strings that have not yet had the chance to be translated.
+
 #### scratch-blocks
 ```
 > npm run translate
