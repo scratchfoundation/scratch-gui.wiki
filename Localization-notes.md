@@ -36,17 +36,31 @@ It's important to push new strings before you pull translations, as this will al
 
 ### Pull updated translations from Transifex
 #### scratch-blocks
-Pull updated translations from transifex (-a to get everything):
+Pull updated translations from Transifex.
+
+If you already have json files for the currently supported languages, you can do:
+
 ```
-> tx pull -a
+> tx pull
 ```
-If there are new languages to add
+
+If there are new languages to add:
+
 ```
 tx pull -l <locale>
 ```
 for example, add Romanian `tx pull -l ro`
 
-Generate the new scratch-msgs:
+
+Note: if you have never pulled translations from Transifex, you will need to pull them initially:
+
+```
+> tx pull -a --minimum-perc=80
+```
+(After doing this, you may need to remove some languages that have > 80% of the 'blocks' resource translated, but do not meet the overall threshold for the entire Scratch Editor project.)
+
+
+Now that you have the latest json files, generate the new scratch-msgs:
 ```
 npm run translate:update
 ```
