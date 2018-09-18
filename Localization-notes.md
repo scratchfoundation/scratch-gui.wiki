@@ -56,6 +56,7 @@ Note: if you have never pulled translations from Transifex, you will need to pul
 
 ```
 > tx pull -a --minimum-perc=80
+> tx pull -l en
 ```
 (After doing this, you may need to remove some languages that have > 80% of the 'blocks' resource translated, but do not meet the overall threshold for the entire Scratch Editor project.)
 
