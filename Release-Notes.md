@@ -1,3 +1,7 @@
+## September 18th, 2018
+### Features
+- Add ability to load a tutorial by `id` in the URL (e.g. `?tutorial=1`)
+
 ## September 17th, 2018
 ### Features
 - Added a "fence" for paint tools to make it harder to loose artwork off the side of the canvas
