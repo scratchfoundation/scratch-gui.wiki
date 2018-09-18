@@ -38,7 +38,7 @@ It's important to push new strings before you pull translations, as this will al
 #### scratch-blocks
 Pull updated translations from Transifex.
 
-If you already have json files for the currently supported languages, you can do:
+If you already have json files for supported languages, you can do:
 
 ```
 > tx pull
