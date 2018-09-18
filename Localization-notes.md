@@ -52,7 +52,7 @@ tx pull -l <locale>
 for example, add Romanian `tx pull -l ro`
 
 
-Note: if you have never pulled translations from Transifex, you will need to pull them initially:
+Note: if you have never pulled translations from Transifex, you will need to pull them initially, and also include the English source:
 
 ```
 > tx pull -a --minimum-perc=80
