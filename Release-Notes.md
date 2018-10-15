@@ -1,3 +1,20 @@
+## October 15th, 2018
+### Features
+- Adds new "fashion" costumes and sprites
+- Adds support for Arabic language
+- Update monitor labels on the stage when the selected language changes
+- Open sound recorder from the "start sound" and "play sound" menus
+
+### Bug Fixes
+- Fixes occasional issue where the paint editor could cause the editor to hang / crash
+- Fixes bugs in the "alert" component
+- Fixes bug where the "translate" extension language list would not be updated after switching editor languages
+- Fixes sprite info pane layout in situations where a language is selected that may go outside the bounds of the pane
+- Fixes issues with the rendering of block comments in right to left (RTL) languages such as Hebrew and Arabic
+- Fixes various issues with execution order of clones between Scratch 2.0 and 3.0
+- Improves performance of projects which use bitmap costumes in "vector" mode
+- Improves URL parameter handling for tutorials and locales
+
 ## October 1st, 2018
 ### Features
 - Add new alerts system when a hardware extension is disconnected
