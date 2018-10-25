@@ -1,6 +1,6 @@
 ## Process for manually updating translations
 
-You need a developer account on Transifex for this.
+You need a [developer account](https://github.com/LLK/scratch-ops/wiki/Transifex-and-Localization) on Transifex for this.
 
 ### Install Transifex client
 
