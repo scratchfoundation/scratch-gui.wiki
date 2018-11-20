@@ -76,13 +76,14 @@ For the time being, we are not pulling everything that scratch-l10n is configure
 
 #### scratch-l10n
 
-Sync editor translations (with `-f` to force update)
+Sync editor translations (with `-f` to force update; then with `-s` to fetch the source language, English)
 ```
-tx pull -r 'scratch-editor.*' -f
+> tx pull -r 'scratch-editor.*' -f
+> tx pull -r 'scratch-editor.*' -s
 ```
 In scratch-l10n we can pull translations from transifex regardless of whether they're complete. The build step excludes languages that are not yet ready. However, if there are new languages that have been added in Transifex, they will need to be pulled explicitly the first time:
 ```
-tx pull -r 'scratch-editor.*' -l <locale>
+> tx pull -r 'scratch-editor.*' -l <locale>
 ```
 Alternatively, `tx pull -r 'scratch-editor.*' -a` will pull every language that's available in transifex. 
 Languages can be added without adding them to the languages menu. This may be useful if a language is incomplete, but it's helpful for reviewers need to see the translations in context. When a language reaches 100% translated, it can be added to the menu. Edit `supported-locales.js`, to add a line to the `locales` const. If it's a language that has been translated on www, the name should be in the `wwwLocales` object. Otherwise find the name of the language as said in the language. We may need to contact the translators for this.
