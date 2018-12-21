@@ -1,50 +1,52 @@
+## Automation ##
+* Scratch-gui, scratch-vm and scratch-paint have cron jobs that automatically push any source changes to transifex on a daily basis.
+* Scratch-l10n has a cron job that runs weekly to pull new translations - check for failing jobs due to bad translations
+
 ## Process for manually updating translations
 
 You need a [developer account](https://github.com/LLK/scratch-ops/wiki/Transifex-and-Localization) on Transifex for this.
 
-### Install Transifex client
+### Set up Transifex
+You don't need to install the Transifex client, but you do need to have an [API token](https://docs.transifex.com/client/introduction#section-authenticating). The scripts expect an environment variable `TX_TOKEN` that is set to your API token.
 
-If you haven't already, install the Transifex client and follow instructions for generating an API token and running `tx init`. (Note that you may need to abort `tx init` partway through; the point is just to establish your Transifex API token locally.)
+You can install the client, but it requires python. Follow the [Transifex instructions to install the client](https://docs.transifex.com/client/introduction).
 
 ## scratch-blocks
 
 Scratch-blocks is outside of the scratch-l10n process, so it has to be handled separately.
 
-### Push the source file to Transifex
-Generate the English source file and sync it with Transifex. If there are new messages, remember to commit the new en.json.
+### Changes to source strings
+If there are changes to the source strings in scratch-blocks, the source needs to be pushed to transifex, and default strings downloaded for all languages as part of the PR that introduces the change.
+
+Generate the English source file. If there are new messages, remember to commit the new en.json.
 ```
 > npm run translate
-> tx push -s
 ```
-### Pull translations from transifex
-If you already have json files for supported languages, pull updates. To be safe, use the `-f` force flag to update to the latest json for each language regardless of timestamp. You can leave off the `-f` and it will just update json for languages with updates since the last time it was sync'd.
+Push the `en.json` source file to transifex
+```
+> npm run translate:sync:src
+```
+Pull updated translations (including defaults for any added strings)
+```
+> npm run translate:sync:translations
+```
 
+For convenience, the push and pull can be run with one command:
 ```
-> tx pull -f
+> npm run translate:update
 ```
 
-`tx pull` only pulls down updates for languages that you already have in your json folder. If there are new languages to add run:
+### Updating translations
+Update the `scratch-l10n` dependency to make sure we're pulling the correct languages.
 
+Pull updated translations
 ```
-tx pull -l <locale>
+> npm run translate:sync:translations
 ```
-for example, add Romanian `tx pull -l ro`
+ 
+`scratch_msgs.js` should be the only changed file.
 
-Note: if you have never pulled translations from Transifex, you will need to pull all the languages corresponding to the `supportedLocales` in scratch-l10n, and include the English source. To get an initial set run:
-
-```
-> tx pull -a --minimum-perc=80
-> tx pull -l en
-```
-This will pull all the languages that have at least 80% of the blocks translated. You will need to remove any languages that do not yet meet the threshold for the editor overall. For example, they have 100% of the blocks translated, but only 50% of the gui.
-
-### Update the Scratch Messages file
-
-Now that you have the latest json files, generate the new scratch-msgs:
-```
-npm run translate:update
-```
-Note: if there are problems in the translations the last command will report them. For example, missing placeholders. You will need to fix the problems in Transifex, and then repeat the instructions to update translations.
+Note: if there are problems in the translations the last command will report them. For example, missing placeholders. You will need to fix the problems in Transifex, and then repeat the command to update translations.
 
 Commit and push the changes to your fork. Create a PR. As long as the PR is just translation updates, it's fine to merge the PR without a review. 
 
