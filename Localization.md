@@ -50,28 +50,18 @@ Note: if there are problems in the translations the last command will report the
 
 Commit and push the changes to your fork. Create a PR. As long as the PR is just translation updates, it's fine to merge the PR without a review. 
 
-## scratch-*
-### Push all new strings to Transifex
+## scratch-gui, scratch-paint & scratch-vm
+Scratch-gui, scratch-paint and scratch-vm all use scripts imported from scratch-l10n to extract strings into an `en.json` source file and to push that file to transifex.
 
-It's important to push new strings before you pull translations, as this will allow Transifex to include defaults (generally the English defaults you have provided) for new strings that have not yet had the chance to be translated.
-
-#### scratch-vm
+Extract strings from source files:
 ```
 > npm run i18n:src
-> tx push -s
 ```
-
-#### scratch-paint
+Push source strings to transifex:
 ```
-> npm run i18n:src
-> tx push -s
+> npm run i18n:push
 ```
-
-#### scratch-gui
-```
-> npm run i18n:src
-> tx push -s
-```
+Note: It's important to push new strings before you pull translations, as this will allow Transifex to include defaults (generally the English defaults you have provided) for new strings that have not yet had the chance to be translated.
 
 ### Pull updated translations from Transifex
 For the time being, we are not pulling everything that scratch-l10n is configured to request -- we just want the editor project's translations. To just update translations from the editor project we specify the resource with the `-r 'scratch-editor.*'` flag. 
