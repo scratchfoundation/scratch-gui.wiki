@@ -1,3 +1,16 @@
+## January 17, 2019
+### Features / Enhancements
+- Improve performance of sprite thumbnails in the sprite selector / info area
+- Blocks comments now have default text (e.g. "Say something...")
+- Add a link to the Cloud Variable monitor when Cloud Variables are used within a project
+- Add support for Bulgarian, Slovak, Latvian, and Norsk Nynorsk languages
+
+### Bug Fixes
+- Ensure that variable monitors appear below the navigation bar (HT @apple502j)
+- Update links in the footer to match new URLs for some resources (HT @apple502j)
+- You can now add a sprite to the sprite selector from the backpack even if there are currently no sprites in the project
+- Loading a project in "embed" or fullscreen views no properly displays the loading screen
+
 ## October 15th, 2018
 ### Features
 - Adds new "fashion" costumes and sprites
