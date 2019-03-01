@@ -14,7 +14,7 @@ npm run deploy
 This should have made and pushed a commit to the `gh-pages` branch, which should now be visible
 at `https://<your username>.github.io/scratch-gui/`
 
-Note that you can optionally publish into a named directory with this command, to make it appear at `https://<your username>.github.io/scratch-gui/<branchName>`
+Note that you can optionally publish into a named directory, to make it appear at `https://<your username>.github.io/scratch-gui/<branchName>`, using this command (using your own choice of branch name):
 
 ```
 npm run deploy -- -e branchName
