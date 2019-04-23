@@ -1,3 +1,15 @@
+## April 18, 2019
+### Features / Enhancements
+- New extension: Vernier Force & Acceleration Sensor
+- Uploading a project from your computer now replaces the contents of the current project (rather than creating a new project)
+- Added support for Hindi to the Translate and Text-to-Speech extensions
+
+### Bug Fixes
+- Adding items to your project from the backpack can no longer result in issues with the project loading on the project page
+- Fix issues where certain types of variable and list names could cause blocks to not appear when loading a project in the editor
+- Various fixes to the "touching color" blocks to better match performance and behavior from Scratch 2.0
+- Various fixes to the Micro:bit and LEGO Education WeDo 2.0 extensions that prevent issues when attempting to send lots of commands (e.g. set LED matrix or turn motor) at the same time
+
 ## January 17, 2019
 ### Features / Enhancements
 - Improve performance of sprite thumbnails in the sprite selector / info area
