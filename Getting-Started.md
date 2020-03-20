@@ -1,4 +1,3 @@
-[Smokey needs Your help to keep this documentation up to date!]
 
 The staging version of the Scratch GUI, a.k.a. the to-be-released Scratch 3.0 Editor, can be viewed at https://llk.github.io/scratch-gui/.
 
