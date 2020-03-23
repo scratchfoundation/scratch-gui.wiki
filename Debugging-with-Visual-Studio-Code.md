@@ -23,3 +23,33 @@ npm | eg2.vscode-npm-script
 Visual Studio IntelliCode | visualstudioexptteam.vscodeintellicode
 XML | redhat.vscode-xml
 YAML | redhat.vscode-yaml
+
+## Debugging in VS Code
+
+These instructions will focus on debugging in Chrome or Chromium. It should be possible to use other browsers but you'll need different VS Code extensions and at least some of the setup instructions will be different.
+
+### Step 0: Install the basics
+
+Goal: Install all software necessary for a basic Scratch 3.0 debugging experience.
+
+1. Install VS Code
+   - Download: <https://code.visualstudio.com/>
+   - Homebrew: `brew cask install visual-studio-code`
+   - Chocolatey: `cinst vscode`
+2. Install Chrome or Chromium
+   - NOTE: Consider using a different browser from the one you use for regular browsing. It can occasionally be nice to restart the browser for debugging purposes and that can be annoying if it also means closing all your ~Stack Overflow and MDN~ reference tabs.
+   - Download
+      - Chrome: <https://www.google.com/chrome/>
+      - Chromium: <https://chromium.woolyss.com/> (WARNING: this is an unofficial site)
+   - Homebrew: `brew cask install google-chrome` or `brew cask install chromium`
+   - Chocolatey: `cinst GoogleChrome` or `cinst chromium`
+3. In VS Code, install the "Debugger for Chrome" extension (search for `msjsdiag.debugger-for-chrome`)
+4. Clone the Scratch 3.0 repositories: see [[Getting Started]]
+
+### Step 1: Running in the debugger
+
+Goal: Get VS Code to pause when the code reaches a `debugger` statement you've manually added to the code.
+
+### Step 2: Breakpoints and Source Maps
+
+Goal: Get VS Code to pause when the code reaches a breakpoint set through VS Code.
