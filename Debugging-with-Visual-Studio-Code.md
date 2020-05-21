@@ -144,6 +144,14 @@ Congratulations! You can now use VS Code to debug Scratch 3.0 code!
 
 ## Step 3: More source maps for multi-root workspaces
 
-Goal: Get VS Code to map `scratch-vm` code correctly
+Goals:
+* Get VS Code to display the non-minified code for `scratch-vm`, and ideally all dependencies
+* Get VS Code to hit breakpoints in `scratch-vm`, and ideally all dependencies
 
-_TODO: Figure this out. Running the `.scripts` command in the VS Code debug window might help._
+Setting your workspace's `sourceMapPathOverrides` configuration like this is a step in the right direction:
+```jsonc
+"sourceMapPathOverrides": {
+     "webpack://GUI/./*": "${workspaceFolder:scratch-gui}/*",
+     "webpack://GUI/./node_modules/scratch-vm/*": "${workspaceFolder:scratch-vm}/*",
+},
+```
