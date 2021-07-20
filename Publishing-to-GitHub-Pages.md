@@ -62,7 +62,7 @@ _Note: You will need to ensure your branch has no lint errors for the build to b
 
 ### Publishing a branch with a custom scratch-* dependency
 If you would like to show off a version of the GUI with a custom build of one of the `scratch-*` packages (usually `scratch-vm` or `scratch-blocks`), follow these steps:
-* In `package.json`, move the `devDependency` for the package to the `dependencies` section, and update it to your branch:
+* In `package.json`, update the dependency to point to your custom build (see below). If it is in the `devDependencies` section, remove it from there and put the one pointing to your custom build in the `dependencies` section:
     ```json
     "devDependencies": {
       ...
@@ -78,11 +78,15 @@ If you would like to show off a version of the GUI with a custom build of one of
       "scratch-vm": "github:yourusername/scratch-vm#your-branch"
     }
     ```
-* Update the `.travis.yml` file to build your git dependencies in the install step. This varies for each repo. Please open an issue in LLK/scratch-gui if you need instructions for a different package:
+* Update the `.circleci/.config.yml` file to build your git dependencies in the install step. This varies for each repo. Please open an issue in LLK/scratch-gui if you need instructions for a different package:
     ```yaml
-    install:
-    - npm install
-    - npm update
-    - cd node_modules/scratch-blocks && ln -s $(npm root)/google-closure-library ../closure-library --force && npm --production=false install && cd -
+    jobs:
+      setup:
+        <<: *defaults
+        steps:
+          ...
+          - run: npm install
+          - run: cd node_modules/scratch-blocks && ln -s $(npm root)/google-closure-library ../closure-library --force && npm --production=false install && cd -
+          ...
     ```
 * Push your scratch-gui branch to your own fork using the "automated" method above, or just push to the LLK fork if you have permission to do so in order to see it on llk.github.io.
