@@ -17,8 +17,8 @@ The main ones are:
 There are also others, like scratch-storage and scratch-audio.
 
 ### Prereqs: 
-- Node 8 (e.g. `brew install node`) 
-    - If you have multiple versions of Node, you can switch between them using nvm on Mac or https://github.com/coreybutler/nvm-windows on windows
+- Node 12 (e.g. `brew install node`) 
+    - If you have multiple versions of Node, you can switch between them using [nvm](https://github.com/nvm-sh/nvm#install--update-script) on Mac or https://github.com/coreybutler/nvm-windows on windows
 - Git (e.g. `brew install git`)
 - GitHub account with SSH key set up
 
